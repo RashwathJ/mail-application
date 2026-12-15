@@ -1,0 +1,419 @@
+1. Poosible to change property values in runtime ?
+
+-> approchus:
+   1 possible we can changes runtime property values but after changes it take old value once restart the server it will take new value.
+   2 use backend DB to assign property value it will work dynamicaly in runtime
+   3 use extranal propery file in runtime we can reload the config property it will take new value
+   4 use spring cloud config
+
+
+    
+	
+http://localhost:8080/mail/properties
+
+
+
+
+mailRequest
+
+{ "recipients":[{"name":"Rashwath","email":"rashwathjk99@gmail.com"}], "subject":"Test","content":"Hello" }
+
+file   sample.pdf
+
+
+
+
+
+
+
+
+
+
+
+
+====================================================================================================
+
+Dear Sir/Madam,
+ 
+I am writing to express my interest in a Software Engineer position at your organization.
+ 
+I am a Software Engineer with 3 years of hands-on experience in developing scalable web and mobile applications using Java, Spring Boot, Microservices, and REST APIs, along with frontend development using React.js, JavaScript, HTML5, and CSS3. I have worked across fintech and utility domains, delivering production-grade solutions in Agile environments.
+ 
+Here's a quick snapshot of my profile:
+ 
+• Total Experience: 3 Years
+• Current CTC: 6.9LPA
+• Expected CTC: As per industry standard
+• Notice Period: Immediate Joiner
+ 
+Key Skills:
+• Backend: Java 8, Spring Boot, Hibernate, Microservices, REST APIs, MySQL, PostgreSQL, JWT, CI/CD (Jenkins/GitLab)
+• Frontend: React.js, JavaScript, HTML5, CSS3, jQuery, Bootstrap
+• Tools & Practices: Git, Maven, Postman, Agile/Scrum
+ 
+I am confident that my full-stack technical background and problem-solving ability would be a great fit for your team. I have attached my resume for your kind consideration.
+ 
+Looking forward to the opportunity to connect.
+ 
+Warm regards,
+Rashwath J
+Software Engineer
+Phone: +91 76191 51467
+Email: rashwathjk@gmail.com
+
+
+===========================================================================================================
+
+1 mailRequest
+
+
+{
+
+  "recipients": [
+  {
+    "name": "HR Team",
+    "email": "keerthi@newzeninfotech.com"
+  },
+  {
+    "name": "HR Team",
+    "email": "info@knovosis.com"
+  },
+  {
+    "name": "HR Team",
+    "email": "padmaja@prophecytechs.com"
+  },
+  {
+    "name": "HR Team",
+    "email": "priya.walia@firstwave-tech.com"
+  },
+  {
+    "name": "HR Team",
+    "email": "Neha.shrivastava@apexon.com"
+  },
+  {
+    "name": "HR Team",
+    "email": "thripura@jobcurator.org"
+  },
+  {
+    "name": "HR Team",
+    "email": "siddhesh.dorugade@hdfc.bank.in"
+  },
+  {
+    "name": "HR Team",
+    "email": "munichandra.reddy@benisontech.com"
+  },
+  {
+    "name": "HR Team",
+    "email": "hr1@aventragroup.com"
+  },
+  {
+    "name": "HR Team",
+    "email": "apojain@deqode.com"
+  },
+  {
+    "name": "HR Team",
+    "email": "ashish.awasthi@in.ey.com"
+  },
+  {
+    "name": "HR Team",
+    "email": "anuj.raut@programming.com"
+  },
+  {
+    "name": "HR Team",
+    "email": "sprosad@teksystems.com"
+  },
+  {
+    "name": "HR Team",
+    "email": "sharashetty@teksystems.com"
+  },
+  {
+    "name": "HR Team",
+    "email": "jobs@workfall.com"
+  },
+  {
+    "name": "HR Team",
+    "email": "career@accelgrowthtech.com"
+  },
+  {
+    "name": "HR Team",
+    "email": "rhea.javed@dexian.com"
+  },
+  {
+    "name": "HR Team",
+    "email": "karthi.p@redbus.com"
+  },
+  {
+    "name": "HR Team",
+    "email": "shanu9246@gmail.com"
+  },
+  {
+    "name": "HR Team",
+    "email": "careers@antino.com"
+  },
+  {
+    "name": "HR Team",
+    "email": "Lakshmi@avtechnoserve.com"
+  },
+  {
+    "name": "HR Team",
+    "email": "Sandeep.Kumar@aven-sys.com"
+  },
+  {
+    "name": "HR Team",
+    "email": "gr@teksystems.com"
+  }
+],
+
+  "subject": "Application for Software Engineer Role – Java Full Stack Developer | 3+ Years Experience | Immediate Joiner",
+
+  "content": "<!DOCTYPE html>
+
+<html>
+
+<head>
+
+  <meta charset='UTF-8'>
+
+</head>
+
+
+
+<body style='font-family: Arial, sans-serif; background-color:#f9f9f9; padding:20px;'>
+
+
+
+  <div style='max-width:600px; margin:auto; background:#ffffff; padding:25px; border-radius:10px; border:1px solid #e0e0e0;'>
+
+
+
+    <p>Dear name-replace,</p> 
+
+
+
+    <p>
+
+      I am writing to express my interest in a <b>Software Engineer</b> position at your organization.
+
+    </p>
+
+
+
+    <p>
+
+      I am a Software Engineer with <b>3+ years of hands-on experience</b> in developing scalable web and mobile applications using
+
+      <b>Java, Spring Boot, Microservices, and REST APIs</b>, along with frontend development using
+
+      <b>React.js, Angular, JavaScript, HTML5, and CSS3</b>. I have worked across fintech and utility domains, delivering production-grade solutions in Agile environments.
+
+    </p>
+
+
+
+    <h3 style='color:#2c3e50;'>Profile Snapshot</h3>
+
+    <ul>
+
+      <li><b>Total Experience:</b> 3 Years</li>
+
+      <li><b>Current CTC:</b> 7 LPA</li>
+
+      <li><b>Expected CTC:</b> As per industry standard</li>
+
+      <li><b>Notice Period:</b> Immediate Joiner</li>
+
+    </ul>
+
+
+
+    <h3 style='color:#2c3e50;'>Key Skills</h3>
+
+   <ul>
+  <li><b>Backend:</b> Java, Spring Boot, Spring Security, JWT, Microservices, REST APIs, Hibernate/JPA</li>
+
+  <li><b>Frontend:</b> React.js, Angular, TypeScript, JavaScript, jQuery, HTML5, CSS3</li>
+
+  <li><b>Databases &amp; Messaging:</b> Oracle, MySQL, PostgreSQL, Apache Kafka</li>
+
+  <li><b>Cloud &amp; DevOps:</b> Docker, Kubernetes, AWS, Jenkins, CI/CD</li>
+
+  <li><b>Testing &amp; Logging:</b> JUnit 5, Mockito, Postman, Log4j</li>
+
+  <li><b>Generative AI:</b> LLM API Integration (GPT/Gemini/Claude), Prompt Engineering</li>
+
+  <li><b>Tools &amp; Practices:</b> Git, GitHub, Maven, IntelliJ IDEA, Agile/Scrum, Code Reviews</li>
+
+  <li><b>Domain:</b> Corporate Banking, Fintech (Appzillon Platform), Power Utilities</li>
+</ul>
+
+
+
+    <p>
+
+      I am confident that my full-stack technical background and problem-solving ability would be a great fit for your team.
+
+      I have attached my resume for your kind consideration.
+
+    </p>
+
+
+
+    <p>
+
+      Looking forward to the opportunity to connect.
+
+    </p>
+
+
+
+    <br>
+
+
+
+    <p>
+
+      Warm regards,<br>
+
+      <b>Rashwath J</b><br>
+
+      Software Engineer<br>
+
+      📞 +91 76191 51467<br>
+
+      📧 <a href='mailto:rashwathjk@gmail.com'>rashwathjk@gmail.com</a>
+
+    </p>
+
+
+
+  </div>
+
+
+
+</body>
+
+</html>"
+
+}
+
+
+2. file
+========================================================================================================================
+
+String contentFinal = content.replace("{{name}}", recipient.getName());
+
+
+http://192.168.43.104:8080/mail/test
+
+
+termux ip : 192.168.43.224
+
+
+http://192.168.43.224:8080/api/your-endpoint
+
+
+
+http://localhost:8080/mail/send
+
+
+http://192.168.43.224:8080/mail/send
+
+
+http://192.168.43.58:8080/mail/send
+
+
+192.168.43.72
+
+
+
+================================================================
+
+28-09-2026
+
+
+{
+	"message": "status",
+	"data": {
+		"vidyalakshmi.tedlapu@quest-global.com": "SUCCESS",
+		"recruitments@avaali.com": "SUCCESS",
+		"Rahul.Singh@tanishasystems.com": "SUCCESS",
+		"hr@nenosystems.com": "SUCCESS",
+		"harsha.g@careersoftusa.com": "SUCCESS",
+		"niranjans@virtuoustech.com": "SUCCESS",
+		"informtozair@gmail.com": "SUCCESS",
+		"anusha.b@shellinfotech.com": "SUCCESS",
+		"mamatha@shellinfotech.com": "SUCCESS",
+		"kishore.s@promantisinc.com": "SUCCESS",
+		"hr@kridanex.com": "SUCCESS",
+		"parul.rana@techindustan.com": "SUCCESS",
+		"Shobhit.kumar@tanishasystems.com": "SUCCESS",
+		"Aastha.choudhary@webkorps.com": "SUCCESS",
+		"deekshithak@novotreeminds.com": "SUCCESS",
+		"hr@seatechnologies.in": "SUCCESS",
+		"dat.nguyen@ev-search.com": "SUCCESS",
+		"hr@alphadottech.com": "SUCCESS",
+		"isha.mishra@botmet.com": "SUCCESS"
+	}
+}
+
+
+============================
+29-09-2026
+192.168.43.254
+
+
+{
+	"message": "status",
+	"data": {
+		"keerthi@newzeninfotech.com": "SUCCESS",
+		"info@knovosis.com": "SUCCESS",
+		"padmaja@prophecytechs.com": "SUCCESS",
+		"priya.walia@firstwave-tech.com": "SUCCESS",
+		"Neha.shrivastava@apexon.com": "SUCCESS",
+		"thripura@jobcurator.org": "SUCCESS",
+		"siddhesh.dorugade@hdfc.bank.in": "SUCCESS",
+		"munichandra.reddy@benisontech.com": "SUCCESS",
+		"hr1@aventragroup.com": "SUCCESS",
+		"apojain@deqode.com": "SUCCESS",
+		"ashish.awasthi@in.ey.com": "SUCCESS",
+		"anuj.raut@programming.com": "SUCCESS",
+		"sprosad@teksystems.com": "SUCCESS",
+		"sharashetty@teksystems.com": "SUCCESS",
+		"jobs@workfall.com": "SUCCESS",
+		"career@accelgrowthtech.com": "SUCCESS",
+		"rhea.javed@dexian.com": "SUCCESS",
+		"karthi.p@redbus.com": "SUCCESS",
+		"shanu9246@gmail.com": "SUCCESS",
+		"careers@antino.com": "SUCCESS",
+		"Lakshmi@avtechnoserve.com": "SUCCESS",
+		"Sandeep.Kumar@aven-sys.com": "SUCCESS",
+		"gr@teksystems.com": "SUCCESS"
+	}
+}
+
+
+===========================================================================================================
+
+192.168.72.190
+
+=====================
+
+curl http://localhost:8080/mail/test
+
+_---------_---------
+4 years 
+============
+
+curl -X POST "http://localhost:8080/mail/send" \
+-F "mailRequest=@$HOME/storage/podcasts/mailapp/mail4.json;type=application/json" \
+-F "file=@$HOME/storage/podcasts/mailapp/Rashwath_J_SDE_4Years_Exp.pdf;type=application/pdf"
+
+=====≠==========
+3 years 
+===========
+curl -X POST "http://localhost:8080/mail/send" \
+-F "mailRequest=@$HOME/storage/podcasts/mailapp/mai3.json;type=application/json" \
+-F "file=@$HOME/storage/podcasts/mailapp/Rashwath_J_SDE_3Years_Exp.pdf;type=application/pdf"
+
+
+
